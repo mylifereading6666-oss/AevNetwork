@@ -6,17 +6,24 @@ AevNetwork is a responsive, static-first gaming community and news frontend conn
 
 ## Current implementation
 - Responsive home page and navigation for mobile, tablet, and desktop
-- Shared AevTools account login/logout
+- Shared AevTools account system: sign-in on AevNetwork and shared profile data
 - Shared profile read/update, including nickname cooldown and appearance settings
+- Community board posts, comments, and reporting controls
+- Friend search, friend requests, acceptance/rejection, and removal
+- Team creation, team applications, leader approval/rejection, friend invitations, membership management, and team chat
 - AevNetwork-specific announcements, news, and update feeds
 - Single-admin dashboard using the existing AevTools administrator authorization
 - AevNetwork-only blacklist controls
 
-## Planned / not yet active
-Community posting, comments, friend requests, teams, tournaments, and related social features may have page shells but are not active until the corresponding functionality is implemented and shown as available in the site.
+## Not yet available
+- Tournament and event management is not implemented yet. The page currently displays a notice that this feature is planned; do not treat tournament registration or participation as available.
 
 ## Use
-Open the [AevNetwork website](https://mylifereading6666-oss.github.io/AevNetwork/). Go to **アカウント** and sign in with the same email/password used for AevTools. Profile settings are shared with AevTools. Nickname changes are limited to once every 14 days.
+1. If you do not have an account, open [AevTools](https://mylifereading6666-oss.github.io/AevTools/) and complete account registration there. You can also use AevTools to access account-related tools such as password reset.
+2. Return to [AevNetwork](https://mylifereading6666-oss.github.io/AevNetwork/), open **アカウント**, and sign in with the same email address and password. AevTools and AevNetwork use the same account, but each site requires its own browser sign-in session.
+3. Open **チーム・大会** and create a team. An active AevNetwork login session is required. If the session expires, sign in again from the AevNetwork **アカウント** page.
+
+Profile settings are shared with AevTools. Nickname changes are limited to once every 14 days. See [Specifications and User Guide](guide.html) for feature-specific instructions.
 
 ## Documentation
 - [Privacy Policy](privacy-policy.html)
